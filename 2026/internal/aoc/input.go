@@ -5,6 +5,7 @@ import (
 	"os"
 )
 
+// ReadLines returns every line of the file at the given path.
 func ReadLines(path string) ([]string, error) {
 	file, err := os.Open(path)
 	if err != nil {
