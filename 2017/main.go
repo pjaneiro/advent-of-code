@@ -4,11 +4,13 @@ import (
 	"github.com/pjaneiro/advent-of-code/2017/corruptionchecksum"
 	"github.com/pjaneiro/advent-of-code/2017/internal/aoc"
 	"github.com/pjaneiro/advent-of-code/2017/inversecaptcha"
+	"github.com/pjaneiro/advent-of-code/2017/spiralmemory"
 )
 
 func main() {
 	aoc.RunAll(
 		inversecaptcha.Run,
 		corruptionchecksum.Run,
+		spiralmemory.Run,
 	)
 }
