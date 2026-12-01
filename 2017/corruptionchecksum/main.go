@@ -1,7 +1,6 @@
 package corruptionchecksum
 
 import (
-	"fmt"
 	"math"
 	"strconv"
 	"strings"
@@ -61,25 +60,10 @@ func Challenge2(data []string) (int, error) {
 }
 
 func Run() {
-	fmt.Println("Day 2 - Corruption Checksum")
-	path := "corruptionchecksum/input.txt"
-	data, err := aoc.ReadLines(path)
-	if err != nil {
-		fmt.Printf("Failed with error '%v'\n", err)
-	}
-
-	var result int
-	result, err = Challenge1(data)
-	if err != nil {
-		fmt.Printf("Error running challenge 1: %v\n", err)
-	} else {
-		fmt.Printf("Challenge 1: %d\n", result)
-	}
-
-	result, err = Challenge2(data)
-	if err != nil {
-		fmt.Printf("Error running challenge 2: %v\n", err)
-	} else {
-		fmt.Printf("Challenge 2: %d\n", result)
-	}
+	aoc.Run(
+		"Day 2 - Corruption Checksum",
+		"corruptionchecksum/input.txt",
+		Challenge1,
+		Challenge2,
+	)
 }

@@ -1,8 +1,6 @@
 package inversecaptcha
 
 import (
-	"fmt"
-
 	"github.com/pjaneiro/advent-of-code/2017/internal/aoc"
 )
 
@@ -38,25 +36,10 @@ func Challenge2(data []string) (int, error) {
 }
 
 func Run() {
-	fmt.Println("Day 1 - Inverse Captcha")
-	path := "inversecaptcha/input.txt"
-	data, err := aoc.ReadLines(path)
-	if err != nil {
-		fmt.Printf("Failed with error '%v'\n", err)
-	}
-
-	var result int
-	result, err = Challenge1(data)
-	if err != nil {
-		fmt.Printf("Error running challenge 1: %v\n", err)
-	} else {
-		fmt.Printf("Challenge 1: %d\n", result)
-	}
-
-	result, err = Challenge2(data)
-	if err != nil {
-		fmt.Printf("Error running challenge 2: %v\n", err)
-	} else {
-		fmt.Printf("Challenge 2: %d\n", result)
-	}
+	aoc.Run(
+		"Day 1 - Inverse Captcha",
+		"inversecaptcha/input.txt",
+		Challenge1,
+		Challenge2,
+	)
 }
