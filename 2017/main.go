@@ -5,20 +5,15 @@ import (
 	"time"
 
 	"github.com/pjaneiro/advent-of-code/2017/corruptionchecksum"
+	"github.com/pjaneiro/advent-of-code/2017/internal/aoc"
 	"github.com/pjaneiro/advent-of-code/2017/inversecaptcha"
 )
 
 func main() {
 	timerAll := time.Now()
-	timer := time.Now()
 
-	timer = time.Now()
-	inversecaptcha.Run()
-	fmt.Printf("Time elapsed: %v\n\n", time.Since(timer))
-
-	timer = time.Now()
-	corruptionchecksum.Run()
-	fmt.Printf("Time elapsed: %v\n\n", time.Since(timer))
+	aoc.RunDay(inversecaptcha.Run)
+	aoc.RunDay(corruptionchecksum.Run)
 
 	fmt.Printf("Total time elapsed: %v\n", time.Since(timerAll))
 }
