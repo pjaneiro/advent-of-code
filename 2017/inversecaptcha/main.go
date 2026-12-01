@@ -1,26 +1,10 @@
 package inversecaptcha
 
 import (
-	"bufio"
 	"fmt"
-	"os"
+
+	"github.com/pjaneiro/advent-of-code/2017/internal/aoc"
 )
-
-func readLines(path string) ([]string, error) {
-	file, err := os.Open(path)
-	if err != nil {
-		return nil, err
-	}
-	defer file.Close()
-
-	var lines []string
-
-	scanner := bufio.NewScanner(file)
-	for scanner.Scan() {
-		lines = append(lines, scanner.Text())
-	}
-	return lines, nil
-}
 
 func parseInput(data []string) []int {
 	var result []int = make([]int, len(data[0]))
@@ -56,7 +40,7 @@ func Challenge2(data []string) (int, error) {
 func Run() {
 	fmt.Println("Day 1 - Inverse Captcha")
 	path := "inversecaptcha/input.txt"
-	data, err := readLines(path)
+	data, err := aoc.ReadLines(path)
 	if err != nil {
 		fmt.Printf("Failed with error '%v'\n", err)
 	}
