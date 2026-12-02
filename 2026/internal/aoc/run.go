@@ -6,7 +6,7 @@ import (
 )
 
 // Challenge solves one part of a day's puzzle from its input lines.
-type Challenge func([]string) (int, error)
+type Challenge[R any] func([]string) (R, error)
 
 // RunDay executes the exercises for a specific day and prints elapsed time.
 func RunDay(day func()) {
@@ -27,26 +27,25 @@ func RunAll(days ...func()) {
 }
 
 // Run executes both challenges for a single day, printing their output.
-func Run(title, path string, challenge1, challenge2 Challenge) {
+func Run[R1, R2 any](title, path string, challenge1 Challenge[R1], challenge2 Challenge[R2]) {
 	fmt.Println(title)
 	data, err := ReadLines(path)
 	if err != nil {
-		fmt.Printf("Failed with error '%v\n", err)
+		fmt.Printf("Failed with error '%v'\n", err)
 		return
 	}
 
-	var result int
-	result, err = challenge1(data)
+	result1, err := challenge1(data)
 	if err != nil {
 		fmt.Printf("Error running challenge 1: %v\n", err)
 	} else {
-		fmt.Printf("Challenge 1: %d\n", result)
+		fmt.Printf("Challenge 1: %v\n", result1)
 	}
 
-	result, err = challenge2(data)
+	result2, err := challenge2(data)
 	if err != nil {
 		fmt.Printf("Error running challenge 2: %v\n", err)
 	} else {
-		fmt.Printf("Challenge 2: %d\n", result)
+		fmt.Printf("Challenge 2: %v\n", result2)
 	}
 }
