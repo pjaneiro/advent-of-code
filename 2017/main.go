@@ -1,6 +1,7 @@
 package main
 
 import (
+	"github.com/pjaneiro/advent-of-code/2017/amazeoftwistytrampolinesallalike"
 	"github.com/pjaneiro/advent-of-code/2017/corruptionchecksum"
 	"github.com/pjaneiro/advent-of-code/2017/highentropypassphrases"
 	"github.com/pjaneiro/advent-of-code/2017/internal/aoc"
@@ -14,5 +15,6 @@ func main() {
 		corruptionchecksum.Run,
 		spiralmemory.Run,
 		highentropypassphrases.Run,
+		amazeoftwistytrampolinesallalike.Run,
 	)
 }
