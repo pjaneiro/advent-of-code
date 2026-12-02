@@ -6,6 +6,7 @@ import (
 	"github.com/pjaneiro/advent-of-code/2017/highentropypassphrases"
 	"github.com/pjaneiro/advent-of-code/2017/internal/aoc"
 	"github.com/pjaneiro/advent-of-code/2017/inversecaptcha"
+	"github.com/pjaneiro/advent-of-code/2017/memoryreallocation"
 	"github.com/pjaneiro/advent-of-code/2017/spiralmemory"
 )
 
@@ -16,5 +17,6 @@ func main() {
 		spiralmemory.Run,
 		highentropypassphrases.Run,
 		amazeoftwistytrampolinesallalike.Run,
+		memoryreallocation.Run,
 	)
 }
