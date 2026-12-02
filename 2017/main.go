@@ -4,6 +4,7 @@ import (
 	"github.com/pjaneiro/advent-of-code/2017/amazeoftwistytrampolinesallalike"
 	"github.com/pjaneiro/advent-of-code/2017/corruptionchecksum"
 	"github.com/pjaneiro/advent-of-code/2017/highentropypassphrases"
+	"github.com/pjaneiro/advent-of-code/2017/iheardyoulikeregisters"
 	"github.com/pjaneiro/advent-of-code/2017/internal/aoc"
 	"github.com/pjaneiro/advent-of-code/2017/inversecaptcha"
 	"github.com/pjaneiro/advent-of-code/2017/memoryreallocation"
@@ -20,5 +21,6 @@ func main() {
 		amazeoftwistytrampolinesallalike.Run,
 		memoryreallocation.Run,
 		recursivecircus.Run,
+		iheardyoulikeregisters.Run,
 	)
 }
