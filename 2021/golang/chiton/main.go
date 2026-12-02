@@ -97,7 +97,7 @@ func findRisk(data [][]int, times int) int {
 		current := (*(heap.Pop(&queue).(*Item)))
 		x, y := current.coords.X, current.coords.Y
 
-		neighbours := []Point{Point{X: x, Y: y - 1}, Point{X: x, Y: y + 1}, Point{X: x - 1, Y: y}, Point{X: x + 1, Y: y}}
+		neighbours := []Point{{X: x, Y: y - 1}, {X: x, Y: y + 1}, {X: x - 1, Y: y}, {X: x + 1, Y: y}}
 		for _, n := range neighbours {
 			if n.X < 0 || n.Y < 0 || n.X >= fullSize || n.Y >= fullSize {
 				continue

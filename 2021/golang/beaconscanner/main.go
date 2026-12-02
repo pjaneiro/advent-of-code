@@ -55,35 +55,35 @@ outerloop:
 
 func rotationMatrices() [24][3][3]int {
 	return [24][3][3]int{
-		[3][3]int{[3]int{1, 0, 0}, [3]int{0, 1, 0}, [3]int{0, 0, 1}}, // identity
-		[3][3]int{[3]int{1, 0, 0}, [3]int{0, 0, -1}, [3]int{0, 1, 0}},
-		[3][3]int{[3]int{1, 0, 0}, [3]int{0, -1, 0}, [3]int{0, 0, -1}},
-		[3][3]int{[3]int{1, 0, 0}, [3]int{0, 0, 1}, [3]int{0, -1, 0}},
+		{{1, 0, 0}, {0, 1, 0}, {0, 0, 1}}, // identity
+		{{1, 0, 0}, {0, 0, -1}, {0, 1, 0}},
+		{{1, 0, 0}, {0, -1, 0}, {0, 0, -1}},
+		{{1, 0, 0}, {0, 0, 1}, {0, -1, 0}},
 
-		[3][3]int{[3]int{0, -1, 0}, [3]int{1, 0, 0}, [3]int{0, 0, 1}},
-		[3][3]int{[3]int{0, 0, 1}, [3]int{1, 0, 0}, [3]int{0, 1, 0}},
-		[3][3]int{[3]int{0, 1, 0}, [3]int{1, 0, 0}, [3]int{0, 0, -1}},
-		[3][3]int{[3]int{0, 0, -1}, [3]int{1, 0, 0}, [3]int{0, -1, 0}},
+		{{0, -1, 0}, {1, 0, 0}, {0, 0, 1}},
+		{{0, 0, 1}, {1, 0, 0}, {0, 1, 0}},
+		{{0, 1, 0}, {1, 0, 0}, {0, 0, -1}},
+		{{0, 0, -1}, {1, 0, 0}, {0, -1, 0}},
 
-		[3][3]int{[3]int{-1, 0, 0}, [3]int{0, -1, 0}, [3]int{0, 0, 1}},
-		[3][3]int{[3]int{-1, 0, 0}, [3]int{0, 0, -1}, [3]int{0, -1, 0}},
-		[3][3]int{[3]int{-1, 0, 0}, [3]int{0, 1, 0}, [3]int{0, 0, -1}},
-		[3][3]int{[3]int{-1, 0, 0}, [3]int{0, 0, 1}, [3]int{0, 1, 0}},
+		{{-1, 0, 0}, {0, -1, 0}, {0, 0, 1}},
+		{{-1, 0, 0}, {0, 0, -1}, {0, -1, 0}},
+		{{-1, 0, 0}, {0, 1, 0}, {0, 0, -1}},
+		{{-1, 0, 0}, {0, 0, 1}, {0, 1, 0}},
 
-		[3][3]int{[3]int{0, 1, 0}, [3]int{-1, 0, 0}, [3]int{0, 0, 1}},
-		[3][3]int{[3]int{0, 0, 1}, [3]int{-1, 0, 0}, [3]int{0, -1, 0}},
-		[3][3]int{[3]int{0, -1, 0}, [3]int{-1, 0, 0}, [3]int{0, 0, -1}},
-		[3][3]int{[3]int{0, 0, -1}, [3]int{-1, 0, 0}, [3]int{0, 1, 0}},
+		{{0, 1, 0}, {-1, 0, 0}, {0, 0, 1}},
+		{{0, 0, 1}, {-1, 0, 0}, {0, -1, 0}},
+		{{0, -1, 0}, {-1, 0, 0}, {0, 0, -1}},
+		{{0, 0, -1}, {-1, 0, 0}, {0, 1, 0}},
 
-		[3][3]int{[3]int{0, 0, -1}, [3]int{0, 1, 0}, [3]int{1, 0, 0}},
-		[3][3]int{[3]int{0, 1, 0}, [3]int{0, 0, 1}, [3]int{1, 0, 0}},
-		[3][3]int{[3]int{0, 0, 1}, [3]int{0, -1, 0}, [3]int{1, 0, 0}},
-		[3][3]int{[3]int{0, -1, 0}, [3]int{0, 0, -1}, [3]int{1, 0, 0}},
+		{{0, 0, -1}, {0, 1, 0}, {1, 0, 0}},
+		{{0, 1, 0}, {0, 0, 1}, {1, 0, 0}},
+		{{0, 0, 1}, {0, -1, 0}, {1, 0, 0}},
+		{{0, -1, 0}, {0, 0, -1}, {1, 0, 0}},
 
-		[3][3]int{[3]int{0, 0, -1}, [3]int{0, -1, 0}, [3]int{-1, 0, 0}},
-		[3][3]int{[3]int{0, -1, 0}, [3]int{0, 0, 1}, [3]int{-1, 0, 0}},
-		[3][3]int{[3]int{0, 0, 1}, [3]int{0, 1, 0}, [3]int{-1, 0, 0}},
-		[3][3]int{[3]int{0, 1, 0}, [3]int{0, 0, -1}, [3]int{-1, 0, 0}},
+		{{0, 0, -1}, {0, -1, 0}, {-1, 0, 0}},
+		{{0, -1, 0}, {0, 0, 1}, {-1, 0, 0}},
+		{{0, 0, 1}, {0, 1, 0}, {-1, 0, 0}},
+		{{0, 1, 0}, {0, 0, -1}, {-1, 0, 0}},
 	}
 }
 
@@ -172,9 +172,9 @@ func intersection(data1 []int, data2 []int) []int {
 
 func Challenge1(data []Scanner) (int, error) {
 	var absPositions map[[3]int]struct{} = make(map[[3]int]struct{})
-	for i, _ := range data {
-		for j, _ := range data[i].Beacons {
-			for k, _ := range data[i].Beacons {
+	for i := range data {
+		for j := range data[i].Beacons {
+			for k := range data[i].Beacons {
 				if k == j {
 					continue
 				}
@@ -183,7 +183,7 @@ func Challenge1(data []Scanner) (int, error) {
 		}
 	}
 	data[0].Pos = [3]int{0, 0, 0}
-	data[0].Rot = [3][3]int{[3]int{1, 0, 0}, [3]int{0, 1, 0}, [3]int{0, 0, 1}}
+	data[0].Rot = [3][3]int{{1, 0, 0}, {0, 1, 0}, {0, 0, 1}}
 	data[0].Located = true
 	positionedScanners := 0
 	for i := 0; i < len(data); i++ {
@@ -252,9 +252,9 @@ outerloop:
 }
 
 func Challenge2(data []Scanner) (int, error) {
-	for i, _ := range data {
-		for j, _ := range data[i].Beacons {
-			for k, _ := range data[i].Beacons {
+	for i := range data {
+		for j := range data[i].Beacons {
+			for k := range data[i].Beacons {
 				if k == j {
 					continue
 				}
@@ -263,7 +263,7 @@ func Challenge2(data []Scanner) (int, error) {
 		}
 	}
 	data[0].Pos = [3]int{0, 0, 0}
-	data[0].Rot = [3][3]int{[3]int{1, 0, 0}, [3]int{0, 1, 0}, [3]int{0, 0, 1}}
+	data[0].Rot = [3][3]int{{1, 0, 0}, {0, 1, 0}, {0, 0, 1}}
 	data[0].Located = true
 	positionedScanners := 0
 	for i := 0; i < len(data); i++ {

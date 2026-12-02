@@ -16,8 +16,8 @@ func TestChallenge1(t *testing.T) {
 	}{
 		{
 			name:     "Example 1",
-			points:   []Point{Point{X: 6, Y: 10}, Point{X: 0, Y: 14}, Point{X: 9, Y: 10}, Point{X: 0, Y: 3}, Point{X: 10, Y: 4}, Point{X: 4, Y: 11}, Point{X: 6, Y: 0}, Point{X: 6, Y: 12}, Point{X: 4, Y: 1}, Point{X: 0, Y: 13}, Point{X: 10, Y: 12}, Point{X: 3, Y: 4}, Point{X: 3, Y: 0}, Point{X: 8, Y: 4}, Point{X: 1, Y: 10}, Point{X: 2, Y: 14}, Point{X: 8, Y: 10}, Point{X: 9, Y: 0}},
-			folds:    []Fold{Fold{Axis: "y", Pos: 7}, Fold{Axis: "x", Pos: 5}},
+			points:   []Point{{X: 6, Y: 10}, {X: 0, Y: 14}, {X: 9, Y: 10}, {X: 0, Y: 3}, {X: 10, Y: 4}, {X: 4, Y: 11}, {X: 6, Y: 0}, {X: 6, Y: 12}, {X: 4, Y: 1}, {X: 0, Y: 13}, {X: 10, Y: 12}, {X: 3, Y: 4}, {X: 3, Y: 0}, {X: 8, Y: 4}, {X: 1, Y: 10}, {X: 2, Y: 14}, {X: 8, Y: 10}, {X: 9, Y: 0}},
+			folds:    []Fold{{Axis: "y", Pos: 7}, {Axis: "x", Pos: 5}},
 			expected: 17,
 			error:    false,
 		},

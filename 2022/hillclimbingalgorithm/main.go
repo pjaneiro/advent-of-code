@@ -62,7 +62,7 @@ func travel(data [][]rune, start Coord, goal Coord, climbing bool) int {
 			continue
 		}
 		visited[coord] = struct{}{}
-		neighbours := []Coord{Coord{X: x, Y: y - 1}, Coord{X: x, Y: y + 1}, Coord{X: x - 1, Y: y}, Coord{X: x + 1, Y: y}}
+		neighbours := []Coord{{X: x, Y: y - 1}, {X: x, Y: y + 1}, {X: x - 1, Y: y}, {X: x + 1, Y: y}}
 		for _, neighbour := range neighbours {
 			if neighbour.X < 0 || neighbour.Y < 0 || neighbour.X >= len(data[0]) || neighbour.Y >= len(data) {
 				continue

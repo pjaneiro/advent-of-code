@@ -15,7 +15,7 @@ func TestChallenge1(t *testing.T) {
 	}{
 		{
 			name:     "Example 1",
-			input:    []Coordinate{Coordinate{X: 1, Y: 1}, Coordinate{X: 1, Y: 6}, Coordinate{X: 8, Y: 3}, Coordinate{X: 3, Y: 4}, Coordinate{X: 5, Y: 5}, Coordinate{X: 8, Y: 9}},
+			input:    []Coordinate{{X: 1, Y: 1}, {X: 1, Y: 6}, {X: 8, Y: 3}, {X: 3, Y: 4}, {X: 5, Y: 5}, {X: 8, Y: 9}},
 			expected: 17,
 			error:    false,
 		},
@@ -44,7 +44,7 @@ func TestChallenge2(t *testing.T) {
 	}{
 		{
 			name:     "Example 1",
-			input:    []Coordinate{Coordinate{X: 1, Y: 1}, Coordinate{X: 1, Y: 6}, Coordinate{X: 8, Y: 3}, Coordinate{X: 3, Y: 4}, Coordinate{X: 5, Y: 5}, Coordinate{X: 8, Y: 9}},
+			input:    []Coordinate{{X: 1, Y: 1}, {X: 1, Y: 6}, {X: 8, Y: 3}, {X: 3, Y: 4}, {X: 5, Y: 5}, {X: 8, Y: 9}},
 			expected: 16,
 			error:    false,
 		},

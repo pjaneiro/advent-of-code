@@ -85,7 +85,7 @@ func Challenge2(starter string, rules map[string]map[string]string) (int64, erro
 	for k, v := range counts {
 		totals[k[0:1]] = totals[k[0:1]] + v
 	}
-	totals[starter[len(starter)-1:len(starter)]]++
+	totals[starter[len(starter)-1:]]++
 	maxCount, minCount := int64(0), int64(math.MaxInt64)
 	for _, v := range totals {
 		if v > maxCount {

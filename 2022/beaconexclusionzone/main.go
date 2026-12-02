@@ -115,12 +115,12 @@ func Challenge1(data []Reading, row int) (int, error) {
 		result += interval[1] - curX + 1
 		curX = interval[1] + 1
 	}
-	for k, _ := range beacons {
+	for k := range beacons {
 		if k.Y == row {
 			result--
 		}
 	}
-	for k, _ := range sensors {
+	for k := range sensors {
 		if k.Y == row {
 			result--
 		}

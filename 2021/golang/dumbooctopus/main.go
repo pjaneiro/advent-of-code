@@ -65,16 +65,16 @@ func Challenge1(data [][]int) (int, error) {
 	count := 0
 	for step := 0; step < 100; step++ {
 		flashes := make(map[Point]bool)
-		for i, _ := range data {
-			for j, _ := range data[i] {
+		for i := range data {
+			for j := range data[i] {
 				data[i][j]++
 				if data[i][j] > 9 {
 					flash(data, flashes, i, j)
 				}
 			}
 		}
-		for i, _ := range data {
-			for j, _ := range data[i] {
+		for i := range data {
+			for j := range data[i] {
 				if data[i][j] > 9 {
 					count++
 					data[i][j] = 0
@@ -88,16 +88,16 @@ func Challenge1(data [][]int) (int, error) {
 func Challenge2(data [][]int) (int, error) {
 	for step := 0; true; step++ {
 		flashes := make(map[Point]bool)
-		for i, _ := range data {
-			for j, _ := range data[i] {
+		for i := range data {
+			for j := range data[i] {
 				data[i][j]++
 				if data[i][j] > 9 {
 					flash(data, flashes, i, j)
 				}
 			}
 		}
-		for i, _ := range data {
-			for j, _ := range data[i] {
+		for i := range data {
+			for j := range data[i] {
 				if data[i][j] > 9 {
 					data[i][j] = 0
 				}
@@ -122,7 +122,7 @@ func Run() {
 	var result int
 
 	cpy = make([][]int, len(data))
-	for i, _ := range data {
+	for i := range data {
 		cpy[i] = make([]int, len(data[i]))
 		copy(cpy[i], data[i])
 	}
@@ -134,7 +134,7 @@ func Run() {
 	}
 
 	cpy = make([][]int, len(data))
-	for i, _ := range data {
+	for i := range data {
 		cpy[i] = make([]int, len(data[i]))
 		copy(cpy[i], data[i])
 	}

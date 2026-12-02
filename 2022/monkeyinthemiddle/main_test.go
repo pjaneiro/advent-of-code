@@ -15,7 +15,7 @@ func TestChallenge1(t *testing.T) {
 	}{
 		{
 			name:     "Example 1",
-			input:    []Monkey{Monkey{Items: []int{79, 98}, Operator: '*', Factor: 19, Test: 23, True: 2, False: 3}, Monkey{Items: []int{54, 65, 75, 74}, Operator: '+', Factor: 6, Test: 19, True: 2, False: 0}, Monkey{Items: []int{79, 60, 97}, Operator: '*', Factor: -1, Test: 13, True: 1, False: 3}, Monkey{Items: []int{74}, Operator: '+', Factor: 3, Test: 17, True: 0, False: 1}},
+			input:    []Monkey{{Items: []int{79, 98}, Operator: '*', Factor: 19, Test: 23, True: 2, False: 3}, {Items: []int{54, 65, 75, 74}, Operator: '+', Factor: 6, Test: 19, True: 2, False: 0}, {Items: []int{79, 60, 97}, Operator: '*', Factor: -1, Test: 13, True: 1, False: 3}, {Items: []int{74}, Operator: '+', Factor: 3, Test: 17, True: 0, False: 1}},
 			expected: 10605,
 			error:    false,
 		},
@@ -44,7 +44,7 @@ func TestChallenge2(t *testing.T) {
 	}{
 		{
 			name:     "Example 1",
-			input:    []Monkey{Monkey{Items: []int{79, 98}, Operator: '*', Factor: 19, Test: 23, True: 2, False: 3}, Monkey{Items: []int{54, 65, 75, 74}, Operator: '+', Factor: 6, Test: 19, True: 2, False: 0}, Monkey{Items: []int{79, 60, 97}, Operator: '*', Factor: -1, Test: 13, True: 1, False: 3}, Monkey{Items: []int{74}, Operator: '+', Factor: 3, Test: 17, True: 0, False: 1}},
+			input:    []Monkey{{Items: []int{79, 98}, Operator: '*', Factor: 19, Test: 23, True: 2, False: 3}, {Items: []int{54, 65, 75, 74}, Operator: '+', Factor: 6, Test: 19, True: 2, False: 0}, {Items: []int{79, 60, 97}, Operator: '*', Factor: -1, Test: 13, True: 1, False: 3}, {Items: []int{74}, Operator: '+', Factor: 3, Test: 17, True: 0, False: 1}},
 			expected: 2713310158,
 			error:    false,
 		},

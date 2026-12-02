@@ -16,8 +16,8 @@ func TestChallenge1(t *testing.T) {
 	}{
 		{
 			name:     "Example 1",
-			state:    [][]byte{[]byte{'Z', 'N'}, []byte{'M', 'C', 'D'}, []byte{'P'}},
-			input:    []Instruction{Instruction{Amt: 1, From: 2, To: 1}, Instruction{Amt: 3, From: 1, To: 3}, Instruction{Amt: 2, From: 2, To: 1}, Instruction{Amt: 1, From: 1, To: 2}},
+			state:    [][]byte{{'Z', 'N'}, {'M', 'C', 'D'}, {'P'}},
+			input:    []Instruction{{Amt: 1, From: 2, To: 1}, {Amt: 3, From: 1, To: 3}, {Amt: 2, From: 2, To: 1}, {Amt: 1, From: 1, To: 2}},
 			expected: "CMZ",
 			error:    false,
 		},
@@ -47,8 +47,8 @@ func TestChallenge2(t *testing.T) {
 	}{
 		{
 			name:     "Example 1",
-			state:    [][]byte{[]byte{'Z', 'N'}, []byte{'M', 'C', 'D'}, []byte{'P'}},
-			input:    []Instruction{Instruction{Amt: 1, From: 2, To: 1}, Instruction{Amt: 3, From: 1, To: 3}, Instruction{Amt: 2, From: 2, To: 1}, Instruction{Amt: 1, From: 1, To: 2}},
+			state:    [][]byte{{'Z', 'N'}, {'M', 'C', 'D'}, {'P'}},
+			input:    []Instruction{{Amt: 1, From: 2, To: 1}, {Amt: 3, From: 1, To: 3}, {Amt: 2, From: 2, To: 1}, {Amt: 1, From: 1, To: 2}},
 			expected: "MCD",
 			error:    false,
 		},

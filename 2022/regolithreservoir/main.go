@@ -163,8 +163,6 @@ func Challenge2(data []string) (int, error) {
 			break
 		}
 	}
-
-	return result, nil
 }
 
 func Run() {

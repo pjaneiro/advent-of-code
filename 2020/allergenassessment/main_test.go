@@ -15,7 +15,7 @@ func TestChallenge1(t *testing.T) {
 	}{
 		{
 			name:     "Example 1",
-			input:    []Recipe{Recipe{Ingredients: []string{"mxmxvkd", "kfcds", "sqjhc", "nhms"}, Allergens: []string{"dairy", "fish"}}, Recipe{Ingredients: []string{"trh", "fvjkl", "sbzzf", "mxmxvkd"}, Allergens: []string{"dairy"}}, Recipe{Ingredients: []string{"sqjhc", "fvjkl"}, Allergens: []string{"soy"}}, Recipe{Ingredients: []string{"sqjhc", "mxmxvkd", "sbzzf"}, Allergens: []string{"fish"}}},
+			input:    []Recipe{{Ingredients: []string{"mxmxvkd", "kfcds", "sqjhc", "nhms"}, Allergens: []string{"dairy", "fish"}}, {Ingredients: []string{"trh", "fvjkl", "sbzzf", "mxmxvkd"}, Allergens: []string{"dairy"}}, {Ingredients: []string{"sqjhc", "fvjkl"}, Allergens: []string{"soy"}}, {Ingredients: []string{"sqjhc", "mxmxvkd", "sbzzf"}, Allergens: []string{"fish"}}},
 			expected: 5,
 			error:    false,
 		},
@@ -44,7 +44,7 @@ func TestChallenge2(t *testing.T) {
 	}{
 		{
 			name:     "Example 1",
-			input:    []Recipe{Recipe{Ingredients: []string{"mxmxvkd", "kfcds", "sqjhc", "nhms"}, Allergens: []string{"dairy", "fish"}}, Recipe{Ingredients: []string{"trh", "fvjkl", "sbzzf", "mxmxvkd"}, Allergens: []string{"dairy"}}, Recipe{Ingredients: []string{"sqjhc", "fvjkl"}, Allergens: []string{"soy"}}, Recipe{Ingredients: []string{"sqjhc", "mxmxvkd", "sbzzf"}, Allergens: []string{"fish"}}},
+			input:    []Recipe{{Ingredients: []string{"mxmxvkd", "kfcds", "sqjhc", "nhms"}, Allergens: []string{"dairy", "fish"}}, {Ingredients: []string{"trh", "fvjkl", "sbzzf", "mxmxvkd"}, Allergens: []string{"dairy"}}, {Ingredients: []string{"sqjhc", "fvjkl"}, Allergens: []string{"soy"}}, {Ingredients: []string{"sqjhc", "mxmxvkd", "sbzzf"}, Allergens: []string{"fish"}}},
 			expected: "mxmxvkd,sqjhc,fvjkl",
 			error:    false,
 		},

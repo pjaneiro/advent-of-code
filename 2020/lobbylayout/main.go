@@ -126,12 +126,12 @@ func Challenge2(data []string) (int, error) {
 				blacks := 0
 
 				neighbours := []Coord{
-					Coord{x: i - 2, y: j},     // w
-					Coord{x: i + 2, y: j},     // e
-					Coord{x: i + 1, y: j + 1}, // ne
-					Coord{x: i + 1, y: j - 1}, // se
-					Coord{x: i - 1, y: j + 1}, // nw
-					Coord{x: i - 1, y: j - 1}, // sw
+					{x: i - 2, y: j},     // w
+					{x: i + 2, y: j},     // e
+					{x: i + 1, y: j + 1}, // ne
+					{x: i + 1, y: j - 1}, // se
+					{x: i - 1, y: j + 1}, // nw
+					{x: i - 1, y: j - 1}, // sw
 				}
 
 				for _, curN := range neighbours {

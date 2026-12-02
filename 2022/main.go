@@ -82,11 +82,9 @@ func main() {
 	regolithreservoir.Run()
 	fmt.Printf("Time elapsed: %v\n\n", time.Since(timer))
 
-
 	timer = time.Now()
 	beaconexclusionzone.Run()
 	fmt.Printf("Time elapsed: %v\n\n", time.Since(timer))
-
 
 	timer = time.Now()
 	proboscideavolcanium.Run()

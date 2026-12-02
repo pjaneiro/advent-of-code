@@ -87,7 +87,7 @@ func getEdgeSet(tile Tile) EdgeSet {
 	var result EdgeSet
 	var leftSlice, rightSlice []string = make([]string, 0), make([]string, 0)
 
-	for i, _ := range tile.Matrix {
+	for i := range tile.Matrix {
 		leftSlice = append(leftSlice, tile.Matrix[i][0])
 		rightSlice = append(rightSlice, tile.Matrix[i][len(tile.Matrix[i])-1])
 	}
@@ -103,7 +103,7 @@ func edgeList(tile Tile) []string {
 	var result []string = make([]string, 0)
 	var leftSlice, rightSlice []string = make([]string, 0), make([]string, 0)
 
-	for i, _ := range tile.Matrix {
+	for i := range tile.Matrix {
 		leftSlice = append(leftSlice, tile.Matrix[i][0])
 		rightSlice = append(rightSlice, tile.Matrix[i][len(tile.Matrix[i])-1])
 	}
@@ -117,7 +117,7 @@ func edgeList(tile Tile) []string {
 
 func flipMatrix(data [][]string) [][]string {
 	var result [][]string = make([][]string, len(data))
-	for i, _ := range data {
+	for i := range data {
 		result[i] = make([]string, len(data[i]))
 		for j := 0; j < len(data[i]); j++ {
 			result[i][len(data[i])-j-1] = data[i][j]
@@ -128,7 +128,7 @@ func flipMatrix(data [][]string) [][]string {
 
 func rotateMatrix(data [][]string) [][]string {
 	var result [][]string = make([][]string, len(data))
-	for i, _ := range data {
+	for i := range data {
 		result[i] = make([]string, len(data[i]))
 	}
 	for i := 0; i < len(data); i++ {
@@ -344,7 +344,7 @@ func align(matrix map[Point]Tile, side int) {
 
 func removeEdges(tile Tile) Tile {
 	var newMatrix [][]string = make([][]string, len(tile.Matrix)-2)
-	for i, _ := range newMatrix {
+	for i := range newMatrix {
 		newMatrix[i] = make([]string, len(tile.Matrix[0])-2)
 	}
 
@@ -390,7 +390,7 @@ func countHashtags(data [][]string) int {
 
 func mergeMatrix(data [][]string) string {
 	result := ""
-	for i, _ := range data {
+	for i := range data {
 		result = result + strings.Join(data[i], "")
 	}
 	return result

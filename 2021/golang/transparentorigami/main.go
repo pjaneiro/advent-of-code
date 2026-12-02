@@ -75,7 +75,7 @@ func Challenge1(points []Point, folds []Fold) (int, error) {
 	}
 	for _, cur := range folds {
 		if cur.Axis == "x" {
-			for k, _ := range matrix {
+			for k := range matrix {
 				if k.X > cur.Pos {
 					diff := k.X - cur.Pos
 					matrix[Point{X: cur.Pos - diff, Y: k.Y}]++
@@ -83,7 +83,7 @@ func Challenge1(points []Point, folds []Fold) (int, error) {
 				}
 			}
 		} else {
-			for k, _ := range matrix {
+			for k := range matrix {
 				if k.Y > cur.Pos {
 					diff := k.Y - cur.Pos
 					matrix[Point{X: k.X, Y: cur.Pos - diff}]++
@@ -103,7 +103,7 @@ func Challenge2(points []Point, folds []Fold) {
 	}
 	for _, cur := range folds {
 		if cur.Axis == "x" {
-			for k, _ := range matrix {
+			for k := range matrix {
 				if k.X > cur.Pos {
 					diff := k.X - cur.Pos
 					matrix[Point{X: cur.Pos - diff, Y: k.Y}]++
@@ -111,7 +111,7 @@ func Challenge2(points []Point, folds []Fold) {
 				}
 			}
 		} else {
-			for k, _ := range matrix {
+			for k := range matrix {
 				if k.Y > cur.Pos {
 					diff := k.Y - cur.Pos
 					matrix[Point{X: k.X, Y: cur.Pos - diff}]++

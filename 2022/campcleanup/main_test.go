@@ -15,7 +15,7 @@ func TestChallenge1(t *testing.T) {
 	}{
 		{
 			name:     "Example 1",
-			input:    []Range{Range{Min1: 2, Max1: 4, Min2: 6, Max2: 8}, Range{Min1: 2, Max1: 3, Min2: 4, Max2: 5}, Range{Min1: 5, Max1: 7, Min2: 7, Max2: 9}, Range{Min1: 2, Max1: 8, Min2: 3, Max2: 7}, Range{Min1: 6, Max1: 6, Min2: 4, Max2: 6}, Range{Min1: 2, Max1: 6, Min2: 4, Max2: 8}},
+			input:    []Range{{Min1: 2, Max1: 4, Min2: 6, Max2: 8}, {Min1: 2, Max1: 3, Min2: 4, Max2: 5}, {Min1: 5, Max1: 7, Min2: 7, Max2: 9}, {Min1: 2, Max1: 8, Min2: 3, Max2: 7}, {Min1: 6, Max1: 6, Min2: 4, Max2: 6}, {Min1: 2, Max1: 6, Min2: 4, Max2: 8}},
 			expected: 2,
 			error:    false,
 		},
@@ -44,7 +44,7 @@ func TestChallenge2(t *testing.T) {
 	}{
 		{
 			name:     "Example 1",
-			input:    []Range{Range{Min1: 2, Max1: 4, Min2: 6, Max2: 8}, Range{Min1: 2, Max1: 3, Min2: 4, Max2: 5}, Range{Min1: 5, Max1: 7, Min2: 7, Max2: 9}, Range{Min1: 2, Max1: 8, Min2: 3, Max2: 7}, Range{Min1: 6, Max1: 6, Min2: 4, Max2: 6}, Range{Min1: 2, Max1: 6, Min2: 4, Max2: 8}},
+			input:    []Range{{Min1: 2, Max1: 4, Min2: 6, Max2: 8}, {Min1: 2, Max1: 3, Min2: 4, Max2: 5}, {Min1: 5, Max1: 7, Min2: 7, Max2: 9}, {Min1: 2, Max1: 8, Min2: 3, Max2: 7}, {Min1: 6, Max1: 6, Min2: 4, Max2: 6}, {Min1: 2, Max1: 6, Min2: 4, Max2: 8}},
 			expected: 4,
 			error:    false,
 		},

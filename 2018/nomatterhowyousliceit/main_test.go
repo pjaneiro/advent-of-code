@@ -15,7 +15,7 @@ func TestChallenge1(t *testing.T) {
 	}{
 		{
 			name:     "Example 1",
-			input:    []Claim{Claim{Id: 1, X: 1, Y: 3, W: 4, H: 4}, Claim{Id: 2, X: 3, Y: 1, W: 4, H: 4}, Claim{Id: 3, X: 5, Y: 5, W: 2, H: 2}},
+			input:    []Claim{{Id: 1, X: 1, Y: 3, W: 4, H: 4}, {Id: 2, X: 3, Y: 1, W: 4, H: 4}, {Id: 3, X: 5, Y: 5, W: 2, H: 2}},
 			expected: 4,
 			error:    false,
 		},
@@ -44,7 +44,7 @@ func TestChallenge2(t *testing.T) {
 	}{
 		{
 			name:     "Example 1",
-			input:    []Claim{Claim{Id: 1, X: 1, Y: 3, W: 4, H: 4}, Claim{Id: 2, X: 3, Y: 1, W: 4, H: 4}, Claim{Id: 3, X: 5, Y: 5, W: 2, H: 2}},
+			input:    []Claim{{Id: 1, X: 1, Y: 3, W: 4, H: 4}, {Id: 2, X: 3, Y: 1, W: 4, H: 4}, {Id: 3, X: 5, Y: 5, W: 2, H: 2}},
 			expected: 3,
 			error:    false,
 		},

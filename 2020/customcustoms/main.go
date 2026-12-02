@@ -24,7 +24,7 @@ func readLines(path string) ([]Form, error) {
 	}
 	defer file.Close()
 
-	var lines []Form = []Form{Form{}}
+	var lines []Form = []Form{{}}
 	var index int = 0
 	var current *Form
 	scanner := bufio.NewScanner(file)

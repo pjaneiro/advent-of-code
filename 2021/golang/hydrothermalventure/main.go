@@ -53,7 +53,7 @@ func readLines(path string) ([]Vector, error) {
 
 func createBoard(x int, y int) [][]int {
 	board := make([][]int, x)
-	for i, _ := range board {
+	for i := range board {
 		board[i] = make([]int, y)
 	}
 	return board
@@ -126,8 +126,8 @@ func markPoints(board [][]int, fromX int, fromY int, toX int, toY int) {
 
 func countPoints(board [][]int) int {
 	result := 0
-	for i, _ := range board {
-		for j, _ := range board[i] {
+	for i := range board {
+		for j := range board[i] {
 			if board[i][j] >= 2 {
 				result++
 			}

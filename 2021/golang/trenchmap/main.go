@@ -64,7 +64,7 @@ func calculateVal(algo string, key []string) bool {
 
 func getBoundaries(data map[Coord]bool) (int, int, int, int) {
 	minX, maxX, minY, maxY := math.MaxInt32, math.MinInt32, math.MaxInt32, math.MinInt32
-	for k, _ := range data {
+	for k := range data {
 		if k.x < minX {
 			minX = k.x
 		}

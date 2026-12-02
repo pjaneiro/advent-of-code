@@ -195,14 +195,14 @@ func Challenge2(data []Moon) (int64, error) {
 func Run() {
 	fmt.Println("Day 12 - The N-Body Problem")
 
-	result, err := Challenge1([]Moon{Moon{X: -6, Y: 2, Z: -9, Vx: 0, Vy: 0, Vz: 0}, Moon{X: 12, Y: -14, Z: -4, Vx: 0, Vy: 0, Vz: 0}, Moon{X: 9, Y: 5, Z: -6, Vx: 0, Vy: 0, Vz: 0}, Moon{X: -1, Y: -4, Z: 9, Vx: 0, Vy: 0, Vz: 0}}, 1000)
+	result, err := Challenge1([]Moon{{X: -6, Y: 2, Z: -9, Vx: 0, Vy: 0, Vz: 0}, {X: 12, Y: -14, Z: -4, Vx: 0, Vy: 0, Vz: 0}, {X: 9, Y: 5, Z: -6, Vx: 0, Vy: 0, Vz: 0}, {X: -1, Y: -4, Z: 9, Vx: 0, Vy: 0, Vz: 0}}, 1000)
 	if err != nil {
 		fmt.Printf("Error running challenge 1: %v\n", err)
 	} else {
 		fmt.Printf("Challenge 1: %d\n", result)
 	}
 
-	result2, err := Challenge2([]Moon{Moon{X: -6, Y: 2, Z: -9, Vx: 0, Vy: 0, Vz: 0}, Moon{X: 12, Y: -14, Z: -4, Vx: 0, Vy: 0, Vz: 0}, Moon{X: 9, Y: 5, Z: -6, Vx: 0, Vy: 0, Vz: 0}, Moon{X: -1, Y: -4, Z: 9, Vx: 0, Vy: 0, Vz: 0}})
+	result2, err := Challenge2([]Moon{{X: -6, Y: 2, Z: -9, Vx: 0, Vy: 0, Vz: 0}, {X: 12, Y: -14, Z: -4, Vx: 0, Vy: 0, Vz: 0}, {X: 9, Y: 5, Z: -6, Vx: 0, Vy: 0, Vz: 0}, {X: -1, Y: -4, Z: 9, Vx: 0, Vy: 0, Vz: 0}})
 	if err != nil {
 		fmt.Printf("Error running challenge 2: %v\n", err)
 	} else {

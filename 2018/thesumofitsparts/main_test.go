@@ -15,7 +15,7 @@ func TestChallenge1(t *testing.T) {
 	}{
 		{
 			name:     "Example 1",
-			input:    []Dependency{Dependency{From: 'C', To: 'A'}, Dependency{From: 'C', To: 'F'}, Dependency{From: 'A', To: 'B'}, Dependency{From: 'A', To: 'D'}, Dependency{From: 'B', To: 'E'}, Dependency{From: 'D', To: 'E'}, Dependency{From: 'F', To: 'E'}},
+			input:    []Dependency{{From: 'C', To: 'A'}, {From: 'C', To: 'F'}, {From: 'A', To: 'B'}, {From: 'A', To: 'D'}, {From: 'B', To: 'E'}, {From: 'D', To: 'E'}, {From: 'F', To: 'E'}},
 			expected: "CABDFE",
 			error:    false,
 		},
@@ -44,7 +44,7 @@ func TestChallenge2(t *testing.T) {
 	}{
 		{
 			name:     "Example 1",
-			input:    []Dependency{Dependency{From: 'C', To: 'A'}, Dependency{From: 'C', To: 'F'}, Dependency{From: 'A', To: 'B'}, Dependency{From: 'A', To: 'D'}, Dependency{From: 'B', To: 'E'}, Dependency{From: 'D', To: 'E'}, Dependency{From: 'F', To: 'E'}},
+			input:    []Dependency{{From: 'C', To: 'A'}, {From: 'C', To: 'F'}, {From: 'A', To: 'B'}, {From: 'A', To: 'D'}, {From: 'B', To: 'E'}, {From: 'D', To: 'E'}, {From: 'F', To: 'E'}},
 			expected: 15,
 			error:    false,
 		},

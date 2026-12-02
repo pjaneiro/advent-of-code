@@ -16,14 +16,14 @@ func TestChallenge1(t *testing.T) {
 	}{
 		{
 			name:     "Example 1",
-			input:    []Moon{Moon{X: -1, Y: 0, Z: 2, Vx: 0, Vy: 0, Vz: 0}, Moon{X: 2, Y: -10, Z: -7, Vx: 0, Vy: 0, Vz: 0}, Moon{X: 4, Y: -8, Z: 8, Vx: 0, Vy: 0, Vz: 0}, Moon{X: 3, Y: 5, Z: -1, Vx: 0, Vy: 0, Vz: 0}},
+			input:    []Moon{{X: -1, Y: 0, Z: 2, Vx: 0, Vy: 0, Vz: 0}, {X: 2, Y: -10, Z: -7, Vx: 0, Vy: 0, Vz: 0}, {X: 4, Y: -8, Z: 8, Vx: 0, Vy: 0, Vz: 0}, {X: 3, Y: 5, Z: -1, Vx: 0, Vy: 0, Vz: 0}},
 			steps:    10,
 			expected: 179,
 			error:    false,
 		},
 		{
 			name:     "Example 2",
-			input:    []Moon{Moon{X: -8, Y: -10, Z: 0, Vx: 0, Vy: 0, Vz: 0}, Moon{X: 5, Y: 5, Z: 10, Vx: 0, Vy: 0, Vz: 0}, Moon{X: 2, Y: -7, Z: 3, Vx: 0, Vy: 0, Vz: 0}, Moon{X: 9, Y: -8, Z: -3, Vx: 0, Vy: 0, Vz: 0}},
+			input:    []Moon{{X: -8, Y: -10, Z: 0, Vx: 0, Vy: 0, Vz: 0}, {X: 5, Y: 5, Z: 10, Vx: 0, Vy: 0, Vz: 0}, {X: 2, Y: -7, Z: 3, Vx: 0, Vy: 0, Vz: 0}, {X: 9, Y: -8, Z: -3, Vx: 0, Vy: 0, Vz: 0}},
 			steps:    100,
 			expected: 1940,
 			error:    false,
@@ -53,13 +53,13 @@ func TestChallenge2(t *testing.T) {
 	}{
 		{
 			name:     "Example 1",
-			input:    []Moon{Moon{X: -1, Y: 0, Z: 2, Vx: 0, Vy: 0, Vz: 0}, Moon{X: 2, Y: -10, Z: -7, Vx: 0, Vy: 0, Vz: 0}, Moon{X: 4, Y: -8, Z: 8, Vx: 0, Vy: 0, Vz: 0}, Moon{X: 3, Y: 5, Z: -1, Vx: 0, Vy: 0, Vz: 0}},
+			input:    []Moon{{X: -1, Y: 0, Z: 2, Vx: 0, Vy: 0, Vz: 0}, {X: 2, Y: -10, Z: -7, Vx: 0, Vy: 0, Vz: 0}, {X: 4, Y: -8, Z: 8, Vx: 0, Vy: 0, Vz: 0}, {X: 3, Y: 5, Z: -1, Vx: 0, Vy: 0, Vz: 0}},
 			expected: 2772,
 			error:    false,
 		},
 		{
 			name:     "Example 2",
-			input:    []Moon{Moon{X: -8, Y: -10, Z: 0, Vx: 0, Vy: 0, Vz: 0}, Moon{X: 5, Y: 5, Z: 10, Vx: 0, Vy: 0, Vz: 0}, Moon{X: 2, Y: -7, Z: 3, Vx: 0, Vy: 0, Vz: 0}, Moon{X: 9, Y: -8, Z: -3, Vx: 0, Vy: 0, Vz: 0}},
+			input:    []Moon{{X: -8, Y: -10, Z: 0, Vx: 0, Vy: 0, Vz: 0}, {X: 5, Y: 5, Z: 10, Vx: 0, Vy: 0, Vz: 0}, {X: 2, Y: -7, Z: 3, Vx: 0, Vy: 0, Vz: 0}, {X: 9, Y: -8, Z: -3, Vx: 0, Vy: 0, Vz: 0}},
 			expected: 4686774924,
 			error:    false,
 		},

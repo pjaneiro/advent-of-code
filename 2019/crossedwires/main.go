@@ -47,7 +47,7 @@ func readLines(path string) ([][]Instruction, error) {
 				ins.Dir = r
 				break
 			}
-			n, err := strconv.Atoi(v[1:len(v)])
+			n, err := strconv.Atoi(v[1:])
 			if err != nil {
 				return lines, errors.New("something went wrong scanning int")
 			}

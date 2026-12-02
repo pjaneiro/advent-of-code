@@ -26,7 +26,7 @@ func readLines(path string) ([]Instruction, error) {
 		line := scanner.Text()
 		var cur Instruction = Instruction{}
 		cur.Dir = []rune(line)[0]
-		cur.Val, err = strconv.Atoi(line[1:len(line)])
+		cur.Val, err = strconv.Atoi(line[1:])
 		if err != nil {
 			return nil, err
 		}
