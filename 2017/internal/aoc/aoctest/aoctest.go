@@ -8,15 +8,15 @@ import (
 )
 
 // TestCase is one example for a puzzle part.
-type TestCase struct {
+type TestCase[R comparable] struct {
 	Name     string
 	Input    []string
-	Expected int
+	Expected R
 	Error    bool
 }
 
 // Run checks fn against every case as a subtest.
-func Run(t *testing.T, name string, fn aoc.Challenge, cases []TestCase) {
+func Run[R comparable](t *testing.T, name string, fn aoc.Challenge[R], cases []TestCase[R]) {
 	t.Helper()
 	for _, tc := range cases {
 		t.Run(tc.Name, func(t *testing.T) {
