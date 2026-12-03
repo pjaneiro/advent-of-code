@@ -10,6 +10,7 @@ import (
 	"github.com/pjaneiro/advent-of-code/2017/memoryreallocation"
 	"github.com/pjaneiro/advent-of-code/2017/recursivecircus"
 	"github.com/pjaneiro/advent-of-code/2017/spiralmemory"
+	"github.com/pjaneiro/advent-of-code/2017/streamprocessing"
 )
 
 func main() {
@@ -22,5 +23,6 @@ func main() {
 		memoryreallocation.Run,
 		recursivecircus.Run,
 		iheardyoulikeregisters.Run,
+		streamprocessing.Run,
 	)
 }
