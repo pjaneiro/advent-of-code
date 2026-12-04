@@ -9,8 +9,7 @@ import (
 func findMinSubString(data string) int {
 	for testLength := 1; testLength <= len(data); testLength++ {
 		found := true
-	TEST:
-		for testI := 0; testI < testLength; testI++ {
+		for testI := 0; testI < testLength && found; testI++ {
 			var candidate byte = '?'
 			for comparingI := testI; comparingI < len(data); comparingI += testLength {
 				if candidate == '?' && data[comparingI] != '?' {
@@ -20,7 +19,7 @@ func findMinSubString(data string) int {
 					continue
 				}
 				found = false
-				break TEST
+				break
 			}
 		}
 		if found {
