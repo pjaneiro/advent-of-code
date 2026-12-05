@@ -1,8 +1,6 @@
 package fulminatingfarmland
 
 import (
-	"strings"
-
 	"github.com/pjaneiro/advent-of-code/2026/internal/aoc"
 )
 
@@ -47,15 +45,20 @@ func Challenge1(data []string) (int, error) {
 func Challenge2(data []string) (int, error) {
 	var counts map[byte]int = colorFrequencies(data[0])
 
-	// Reverse the colors, so each color is followed by the furthest one.
-	newRoute := ""
+	result := 0
 	length := len(colors)
+
+	cur := colors[0]
 	for i := range colors {
 		c := colors[(length-i)%length]
-		newRoute += strings.Repeat(string(c), counts[c])
+		if counts[c] == 0 {
+			continue
+		}
+		result += distances[cur][c] + length*(counts[c]-1)
+		cur = c
 	}
 
-	return calculateTotalRouteDistance(newRoute), nil
+	return result, nil
 }
 
 func Run() {
