@@ -6,6 +6,7 @@ import (
 	"github.com/pjaneiro/advent-of-code/2026/fulminatingfarmland"
 	"github.com/pjaneiro/advent-of-code/2026/internal/aoc"
 	"github.com/pjaneiro/advent-of-code/2026/perilouspier"
+	"github.com/pjaneiro/advent-of-code/2026/rhythmicfactory"
 )
 
 func main() {
@@ -14,5 +15,6 @@ func main() {
 		fulminatingfarmland.Run,
 		foggyforest.Run,
 		perilouspier.Run,
+		rhythmicfactory.Run,
 	)
 }
