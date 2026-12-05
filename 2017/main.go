@@ -7,6 +7,7 @@ import (
 	"github.com/pjaneiro/advent-of-code/2017/iheardyoulikeregisters"
 	"github.com/pjaneiro/advent-of-code/2017/internal/aoc"
 	"github.com/pjaneiro/advent-of-code/2017/inversecaptcha"
+	"github.com/pjaneiro/advent-of-code/2017/knothash"
 	"github.com/pjaneiro/advent-of-code/2017/memoryreallocation"
 	"github.com/pjaneiro/advent-of-code/2017/recursivecircus"
 	"github.com/pjaneiro/advent-of-code/2017/spiralmemory"
@@ -24,5 +25,6 @@ func main() {
 		recursivecircus.Run,
 		iheardyoulikeregisters.Run,
 		streamprocessing.Run,
+		knothash.Run,
 	)
 }
